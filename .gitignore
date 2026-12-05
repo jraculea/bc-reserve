@@ -1,0 +1,5 @@
+# Local directory for agent specs
+/.plans/
+
+# The instructor's course files/notes
+/docs/course-notes/
