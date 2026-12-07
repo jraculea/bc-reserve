@@ -1,9 +1,8 @@
-# BC Booker
+# BC Reserve
 
 > A real-time study room reservation system for the Brooklyn College Library.
-> *BC Booker is a temporary name until the team picks an official one.*
 
-BC Booker is a **system design project** for CISC 3140 (Design and Implementation of Large-Scale Applications, Fall 2026) at Brooklyn College. The project designs a complete system **without writing application code**. It covers requirements, capacity estimates, architecture diagrams, data design, and the trade-offs behind each decision.
+BC Reserve is a **system design project** for CISC 3140 (Design and Implementation of Large-Scale Applications, Fall 2026) at Brooklyn College. The project designs a complete system **without writing application code**. It covers requirements, capacity estimates, architecture diagrams, data design, and the trade-offs behind each decision.
 
 **Team:** Andrew · Vanna · Emily · Justin
 
@@ -15,7 +14,7 @@ Today, a student who needs a study room must go to the library's New Media Cente
 
 ## The Solution
 
-BC Booker lets students:
+BC Reserve lets students:
 
 - See the real-time status of all 17 study rooms and filter by date, time, length, party size, and features (whiteboard, PC, TV/projector, adaptive equipment).
 - Create a **party**, invite classmates, and book a room once at least 1 member confirms.

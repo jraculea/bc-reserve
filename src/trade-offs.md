@@ -1,6 +1,6 @@
 # Design Trade-offs
 
-This file records each major BC Booker design decision: what we chose, what we compared it against, why we chose it, and what we give up. It supports **Phase 7: Design Evaluation** and the presentation. The rubric gives 25% to "Design Justifications / Trade-offs."
+This file records each major BC Reserve design decision: what we chose, what we compared it against, why we chose it, and what we give up. It supports **Phase 7: Design Evaluation** and the presentation. The rubric gives 25% to "Design Justifications / Trade-offs."
 
 **How to use this file**
 
@@ -48,7 +48,7 @@ This file records each major BC Booker design decision: what we chose, what we c
   | 60 min (normal) | 1 − 60 ÷ 4,035 ≈ **98.5%** | 1 − 60 ÷ 2,025 ≈ **97.0%** |
   | 15 min (exams) | 1 − 15 ÷ 4,035 ≈ **99.63%** | 1 − 15 ÷ 2,025 ≈ **99.26%** |
 
-- **Alternative:** **99.9% / 99.95%**, typical default targets for large-scale applications with strong consistency. In Spring/Fall, they allow about 4 minutes (4,035 × 0.001) and about 2 minutes (4,035 × 0.0005) of downtime per week. These defaults are not tied to any value in BC Booker.
+- **Alternative:** **99.9% / 99.95%**, typical default targets for large-scale applications with strong consistency. In Spring/Fall, they allow about 4 minutes (4,035 × 0.001) and about 2 minutes (4,035 × 0.0005) of downtime per week. These defaults are not tied to any value in BC Reserve.
 - **Trade-off we accept:** 98.5% looks weaker on a slide than the typical 99.9%. We chose a number our recovery plan can actually meet. Option A (D2) means students are not penalized during that downtime, and staff switch to a printed schedule and a manual log.
 - **In one sentence:** "Each downtime budget matches a real value in the system: one full recovery (1 hour) in a normal week, and one check-in window (15 minutes) in an exam week."
 - **Source:** Phase 2, NFR "Availability" and "Fault tolerance"; R17, R20.
@@ -113,8 +113,8 @@ This file records each major BC Booker design decision: what we chose, what we c
 ### D8. CUNY single sign-on
 
 - **Chosen:** Students sign in with CUNY Login (SSO). The system receives name, BC email, and EMPLID, and stores no passwords. Fallback if BC IT does not grant SSO access: a verified @bcmail.cuny.edu account plus EMPLID.
-- **Alternative:** BC Booker's own username/password accounts.
-- **Why:** BC Booker stores no passwords, and it uses the college's existing two-factor authentication and security standards. Only enrolled BC students can book.
+- **Alternative:** BC Reserve's own username/password accounts.
+- **Why:** BC Reserve stores no passwords, and it uses the college's existing two-factor authentication and security standards. Only enrolled BC students can book.
 - **Trade-off we accept:** the system depends on BC IT approval, so the design keeps the email-verification fallback.
 - **In one sentence:** "Students log in the way they already do for CUNY, and we never store a password."
 - **Source:** Phase 2, FR "Authentication & Accounts"; Phase 6 notes (Security); R1.
