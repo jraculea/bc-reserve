@@ -6,17 +6,17 @@ Instructions for AI assistants (Claude Code, GitHub Copilot, Codex, Cursor, and 
 
 ## Project Overview
 
-**BC Booker** (temporary name until the team picks an official one) is a CISC 3140 (Design and Implementation of Large-Scale Applications, Fall 2026) semester-long team project by 4 students: **Andrew, Vanna, Emily, and Justin**.
+**BC Reserve** is a CISC 3140 (Design and Implementation of Large-Scale Applications, Fall 2026) semester-long team project by 4 students: **Andrew, Vanna, Emily, and Justin**.
 
 The project designs a complete system concept **without writing application code**. The team analyzes requirements, estimates capacity, draws architecture diagrams, evaluates design choices, and presents a justified solution.
 
 ### Problem Domain
 
-BC Booker replaces the Brooklyn College Library New Media Center (NMC) study room process. Today, students queue in person, staff track rooms in Google Sheets, and students sign in with Google Forms. BC Booker is a web/mobile platform where students see room availability in real time and book rooms as a group from anywhere.
+BC Reserve replaces the Brooklyn College Library New Media Center (NMC) study room process. Today, students queue in person, staff track rooms in Google Sheets, and students sign in with Google Forms. BC Reserve is a web/mobile platform where students see room availability in real time and book rooms as a group from anywhere.
 
 ### Core Design Areas
 
-The professor assigned our team the **Ticket Booking System** project. Its required main design areas are **reservations, concurrency, locking, queues, and payments**. BC Booker applies that project to library study rooms, so the design must cover all 5:
+The professor assigned our team the **Ticket Booking System** project. Its required main design areas are **reservations, concurrency, locking, queues, and payments**. BC Reserve applies that project to library study rooms, so the design must cover all 5:
 
 1. **Reservations**: room search and filtering, temporary slot holds, session limits (3 hours on normal days, 2 hours around exam days), a 30-minute per-student cooldown, and automatic cancellation when a party does not check in by EMPLID in time.
 2. **Concurrency**: many students requesting the same slot at once, and group confirmation (a Party Host plus at least 1 confirmed Party Member) before a booking is final.
@@ -130,7 +130,6 @@ The Phase 6 **Security** notes (CUNY account verification, SSO, the college's tw
 
 ### Other open items (not highlighted)
 
-- **App name**: "BC Booker" is still temporary. The team will confirm it after the professor's Check-In 4 review. The Phase 3 component diagram still says `(Project_Title_Here)`.
 - **Phase 9 roles**: the role table is empty, and the guide also requires a weekly meeting log / progress tracker.
 - **Empty or partial phases**: Phases 4, 7, and 8 are empty. Phases 5 and 6 are rough notes (see above).
 - **gRPC**: the to-do list asks whether to note gRPC in the diagram or the document.
@@ -141,6 +140,7 @@ The team has decided these. The PDF text still needs the change. Do not copy the
 
 | Item | Correct value | Where the PDF is wrong |
 |---|---|---|
+| App name | "BC Reserve" | Phase 3 component diagram title says `(Project_Title_Here)` |
 | SSE spelling | "SSE" (server-sent events) | Phase 6 WebSockets note says "WebSocket/SEE gateway" |
 
 ### Maturity of each phase
@@ -162,7 +162,7 @@ The final report follows the phases in `docs/project-guide.pdf`. Every phase use
 2. **Who are the users?** A `| User Type | Description |` table with: Party Host, Party Member, New Media Center Staff, System Administrator.
 3. **What are the main user goals?** Split into **Main Goals** and **Sub-Goals**.
 4. **What is the expected scale?** Includes the **Back-of-the-Envelope Calculations**: inputs and assumptions table, schedule and demand table, DAU (normal vs. exams), read/write ratio, QPS and peak concurrency, storage, and bandwidth. Show every formula and step.
-5. **Are there any similar systems we can take inspiration from?** A `| System | What it does | Pattern we borrow for BC Booker |` table (e.g., Ticketmaster TTL holds, OpenTable no-show policies, Calendly).
+5. **Are there any similar systems we can take inspiration from?** A `| System | What it does | Pattern we borrow for BC Reserve |` table (e.g., Ticketmaster TTL holds, OpenTable no-show policies, Calendly).
 
 ### Phase 2
 **Heading**: `Phase 2: Requirement Analysis`
@@ -256,7 +256,7 @@ Supporting files feed into phases rather than being added whole: `src/trade-offs
 | `src/trade-offs.md` | Log of design decisions: chosen option, alternatives, reasoning, and accepted trade-offs (feeds Phase 7 and the presentation) |
 | `src/phases/phase-N-*.md` | One page per phase (1–9). **Placeholders for now**: the PDF stays the source until the team converts each phase after the professor's review. |
 | `src/concepts/` | Optional background pages on how the general techniques in the design work (e.g., TTL holds, locking, queues). Phase pages link here instead of repeating them. `src/concepts/README.md` explains the folder and lists possible topics. |
-| `src/diagrams/` | Diagrams, named `bcb-<diagram>.svg` (e.g., `bcb-component-diagram.svg`, `bcb-architecture.svg`, `bcb-erd.svg`, `bcb-communication-diagram.svg` for Phases 3–6). Empty for now (`.gitkeep`). |
+| `src/diagrams/` | Diagrams, named `bcr-<diagram>.svg` (e.g., `bcr-component-diagram.svg`, `bcr-architecture.svg`, `bcr-erd.svg`, `bcr-communication-diagram.svg` for Phases 3–6). Empty for now (`.gitkeep`). |
 | `src/future-enhancements.md` | Improvements beyond the current design (required report section, placed after Phase 9) |
 | `src/meeting-log.md` | Weekly meeting log: date, attendees, decisions, and next steps (Phase 9 deliverable) |
 | `src/references.md` | Every outside source the design cites, grouped by phase (matches the PDF's "References & Sources" section) |

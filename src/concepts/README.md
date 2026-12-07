@@ -2,7 +2,7 @@
 
 > *OPTIONAL DIRECTORY*
 
-This folder explains **how the general concepts in the BC Booker design work**. Each page covers one concept, such as TTL holds, database locking, or message queues. Explanations do not need to depend on BC Booker.
+This folder explains **how the general concepts in the BC Reserve design work**. Each page covers one concept, such as TTL holds, database locking, or message queues. Explanations do not need to depend on BC Reserve.
 
 Read a concept pages for clarification on the techniques in phase pages. They can be used to prepare for the presentation when asked questions, such as "How does your hold actually prevent double-booking?"
 
@@ -19,7 +19,7 @@ Read a concept pages for clarification on the techniques in phase pages. They ca
 - Name the file after the technique, in lowercase with hyphens (e.g., `ttl-holds.md`).
 - Start with what the technique does and the problem it solves.
 - Explain how it works, step by step, with a short example. A Mermaid diagram is fine; application code probably not (this is a no-code project).
-- End with a **Used in BC Booker** line that links to the phase pages and `trade-offs.md` entries that use it.
+- End with a **Used in BC Reserve** line that links to the phase pages and `trade-offs.md` entries that use it.
 - Keep design decisions out of this folder. They belong in the phase pages and `trade-offs.md`.
 
 ## Possible topics
